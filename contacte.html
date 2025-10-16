@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <title>UrbanFit | Contacte</title>
+  <link rel="stylesheet" href="global.css">
+  <style>
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    input, textarea {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-family: inherit;
+    }
+    button {
+      background: #f8c22e;
+      border: none;
+      padding: 10px;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .info {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .mapa {
+      background: #ddd;
+      height: 200px;
+      border-radius: 10px;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <h2>UrbanFit</h2>
+      <div>
+        <a href="index.html">Inici</a>
+        <a href="productes.html">Productes</a>
+        <a href="contacte.html">Contacte</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Contacta amb nosaltres</h1>
+    <div class="grid">
+      <form>
+        <input type="text" placeholder="Nom complet" required>
+        <input type="email" placeholder="Correu electrònic" required>
+        <textarea rows="5" placeholder="El teu missatge"></textarea>
+        <button>Enviar</button>
+      </form>
+
+      <div class="info">
+        <h3>UrbanFit Barcelona</h3>
+        <p><b>Adreça:</b> Carrer del Comerç, 45 · Barcelona</p>
+        <p><b>Horari:</b> Dl-Dv 10:00–20:00</p>
+        <p><b>Telèfon:</b> +34 932 123 456</p>
+        <div class="mapa"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 UrbanFit · Contacte: info@urbanfit.com
+  </footer>
+</body>
+</html>

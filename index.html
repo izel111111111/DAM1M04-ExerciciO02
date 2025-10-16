@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <title>UrbanFit | Moda Urbana</title>
+  <link rel="stylesheet" href="global.css">
+  <style>
+    
+    .hero {
+      text-align: center;
+      padding: 120px 20px 80px;
+      background: url('https://picsum.photos/1200/400?grayscale') center/cover no-repeat;
+      color: white;
+    }
+    .hero h1 { font-size: 3em; }
+    .hero p { font-size: 1.2em; margin: 10px 0 30px; }
+    .hero a {
+      display: inline-block;
+      background: #f8c22e;
+      color: #111;
+      padding: 12px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .cards {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 40px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      flex: 1 1 280px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .benefits {
+      background: #f8c22e;
+      color: #111;
+      display: flex;
+      justify-content: space-around;
+      padding: 15px 0;
+      margin-top: 40px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <h2>UrbanFit</h2>
+      <div>
+        <a href="index.html">Inici</a>
+        <a href="productes.html">Productes</a>
+        <a href="contacte.html">Contacte</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Descobreix el teu estil</h1>
+      <p>Moda urbana i sostenible per a cada dia.</p>
+      <a href="productes.html">Compra ara</a>
+    </section>
+
+    <section class="cards">
+      <div class="card">
+        <h3>Roba Streetwear</h3>
+        <p>Dissenys actuals amb materials ecològics.</p>
+        <span>#eco</span> <span>#street</span>
+      </div>
+      <div class="card">
+        <h3>Accessoris</h3>
+        <p>Completa el teu look amb les últimes tendències.</p>
+        <span>#urbà</span> <span>#detalls</span>
+      </div>
+      <div class="card">
+        <h3>Novetats</h3>
+        <p>Nova col·lecció cada mes amb disseny exclusiu.</p>
+        <span>#nou</span> <span>#original</span>
+      </div>
+    </section>
+
+    <div class="benefits">
+      <span>Enviament 48h</span>
+      <span>Canvis gratuïts</span>
+      <span>Pagament segur</span>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 UrbanFit · Contacte: info@urbanfit.com
+  </footer>
+</body>
+</html>
